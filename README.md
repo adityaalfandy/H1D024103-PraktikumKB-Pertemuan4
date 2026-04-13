@@ -237,9 +237,9 @@ Menjalankan aplikasi GUI.
 ## 1. Tampilan Awal Program
 
 
-```
+
 ![Tampilan Awal](awal.png)
-```
+
 
 Output:
 
@@ -252,9 +252,9 @@ Mulai Diagnosa
 ## 2. Tampilan Pertanyaan Diagnosa
 
 
-```
+
 ![Pertanyaan Diagnosa](pertanyan.png)
-```
+
 
 Contoh:
 
@@ -262,9 +262,9 @@ Apakah laptop sering mengalami Blue Screen?
 
 ## 3. Hasil Diagnosa Laptop
 
-```
+
 ![Hasil Diagnosa](akhir.png)
-```
+
 
 ---
 
